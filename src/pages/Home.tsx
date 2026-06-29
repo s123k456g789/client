@@ -8,7 +8,7 @@ export default function Home() {
           <span className="eyebrow">miniBeton</span>
           <h1>הבית הדיגיטלי של הקבלנים והלקוחות</h1>
           <p>
-            ניהול ההגשה וההרשמה בקו נקי, אלגנטי ואירופאי. בחר את הדרך שלך וגש לטופס המתאים בהתאם לתפקידך.
+            ניהול ההגשה וההרשמה . בחר את הדרך שלך וגש לטופס המתאים בהתאם לתפקידך.
           </p>
           <div className="hero-actions">
             <Link className="button button-primary" to="/signin">

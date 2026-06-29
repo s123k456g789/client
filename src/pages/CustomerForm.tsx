@@ -16,7 +16,7 @@ export default function CustomerForm() {
       const created = await api.createCustomer(form)
       setStatus('הפרטים נרשמו בהצלחה')
       saveUser({ role: 'customer', userId: created.id ?? 0, userName: created.user_name })
-      navigate('/customer-details')
+      navigate('/dashboard', { state: { role: 'customer', userId: created.id, userName: created.user_name } })
     } catch (err) {
       setStatus('אירעה שגיאה, נסה שוב')
     }

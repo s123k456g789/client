@@ -16,7 +16,7 @@ export default function ContractorForm() {
       const created = await api.createContractor(form)
       setStatus('הפרטים נרשמו בהצלחה')
       saveUser({ role: 'contractor', userId: created.id ?? 0, userName: created.user_name })
-      navigate('/contractor-details')
+      navigate('/dashboard', { state: { role: 'contractor', userId: created.id, userName: created.user_name } })
     } catch (err) {
       setStatus('אירעה שגיאה, נסה שוב')
     }

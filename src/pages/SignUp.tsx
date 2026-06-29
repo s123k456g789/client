@@ -23,13 +23,22 @@ export default function SignUp() {
         <span className="eyebrow">הרשמה</span>
         <h1>בחר תפקיד</h1>
         <form onSubmit={submit} className="auth-form">
-          <label>
-            אני רוצה להירשם בתור
-            <select value={role} onChange={(e) => setRole(e.target.value as 'contractor' | 'customer')}>
-              <option value="contractor">קבלן</option>
-              <option value="customer">לקוח</option>
-            </select>
-          </label>
+          <div className="role-choice">
+            <button
+              type="button"
+              className={`role-button ${role === 'contractor' ? 'active' : ''}`}
+              onClick={() => setRole('contractor')}
+            >
+              קבלן
+            </button>
+            <button
+              type="button"
+              className={`role-button ${role === 'customer' ? 'active' : ''}`}
+              onClick={() => setRole('customer')}
+            >
+              לקוח
+            </button>
+          </div>
           <button className="button button-primary" type="submit">
             המשך
           </button>

@@ -10,6 +10,7 @@ import ContractorOffers from './pages/ContractorOffers'
 import ConcreteRequests from './pages/ConcreteRequests'
 import ContractorConcreteDetails from './pages/ContractorConcreteDetails'
 import CustomerConcreteDetails from './pages/CustomerConcreteDetails'
+import Dashboard from './pages/Dashboard'
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/signin" element={<SignIn />} />
           <Route path="/signup" element={<SignUp />} />
+          <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/signup/contractor" element={<ContractorForm />} />
           <Route path="/signup/customer" element={<CustomerForm />} />
           <Route path="/contractor-details" element={<ContractorConcreteDetails />} />
